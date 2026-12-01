@@ -1,10 +1,10 @@
 {
-  "version": "1.0.9",
-  "last_update_date": "2026-11-01",
-  "total_sequences": 61328,
-  "train_sequences": 54893,
-  "test_sequences": 6435,
-  "last_run_added": 688,
+  "version": "1.0.10",
+  "last_update_date": "2026-12-01",
+  "total_sequences": 61712,
+  "train_sequences": 55239,
+  "test_sequences": 6473,
+  "last_run_added": 384,
   "run_history": [
     {
       "date": "2026-03-02",
@@ -392,6 +392,49 @@
           "failed_title": 2,
           "failed_seq": 1947,
           "passed": 688
+        }
+      }
+    },
+    {
+      "date": "2026-12-01",
+      "version": "1.0.10",
+      "sequences_added": 384,
+      "train_added": 346,
+      "test_added": 38,
+      "bump_type": "build",
+      "total_after": 61712,
+      "breakdown": {
+        "by_family": {
+          "Adenoviridae": 6,
+          "Astroviridae": 11,
+          "Flaviviridae": 75,
+          "Parvoviridae": 10,
+          "Hepadnaviridae": 112,
+          "Papillomaviridae": 3,
+          "Togaviridae": 26,
+          "Poxviridae": 106,
+          "Rhabdoviridae": 33,
+          "Picornaviridae": 2
+        },
+        "by_host": {
+          "human": 180,
+          "non-human": 204
+        },
+        "by_host_category": {
+          "Mammal": 194,
+          "Avian": 53,
+          "Insect": 33,
+          "Unknown": 104
+        },
+        "labeling_tiers": {
+          "gemini_annotated": 0,
+          "not_gemini": 384
+        },
+        "qc": {
+          "fetched": 704,
+          "failed_title": 0,
+          "failed_seq": 320,
+          "passed": 384
         }
       }
     }
